@@ -2,179 +2,39 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>About | Golu Sharma – Java Backend Developer</title>
+  <title>About Golu Sharma | Java Backend Developer</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- SEO -->
-  <meta name="description"
-        content="About Golu Sharma – Java Backend Developer and IT engineering student focused on backend systems, APIs, databases, and real-world software architecture.">
-  <meta name="keywords"
-        content="Golu Sharma, Java Backend Developer, IT Student, Spring Boot, REST API, Backend Systems">
-
+  <meta name="description" content="About Golu Sharma, an Information Technology Engineering student from ITM College Gwalior focused on Java, Spring Boot, MySQL, REST APIs and backend development.">
+  <meta name="keywords" content="Golu Sharma, About Golu Sharma, Java Backend Developer, ITM College Gwalior, RGPV, Spring Boot, MySQL, Backend Developer">
   <link rel="stylesheet" href="../assets/css/style.css">
 
   <style>
-    /* ---------- ABOUT PAGE ONLY ---------- */
-
-    .about-hero{
-      min-height:100vh;
-      background:
-        radial-gradient(circle at top right, rgba(56,189,248,.18), transparent 60%),
-        radial-gradient(circle at bottom left, rgba(14,165,233,.12), transparent 60%);
-      padding:80px 20px;
-    }
-
-    .about-wrapper{
-      max-width:1000px;
-      margin:auto;
-    }
-
-    .about-card{
-      background:rgba(2,6,23,0.9);
-      border:1px solid #1e293b;
-      border-radius:22px;
-      padding:55px;
-    }
-
-    .about-title{
-      font-size:44px;
-      margin:0;
-    }
-
-    .about-subtitle{
-      color:#38bdf8;
-      font-size:20px;
-      margin:10px 0 30px;
-    }
-
-    .about-text{
-      color:#cbd5f5;
-      line-height:1.9;
-      margin-bottom:22px;
-      font-size:16px;
-    }
-
-    .highlight{
-      color:#38bdf8;
-      font-weight:600;
-    }
-
-    .divider{
-      margin:45px 0;
-      border:0;
-      border-top:1px solid #1e293b;
-    }
-
-    /* focus cards */
-    .focus-grid{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-      gap:25px;
-      margin-top:25px;
-    }
-
-    .focus-box{
-      background:rgba(255,255,255,0.03);
-      border:1px solid #1e293b;
-      border-radius:16px;
-      padding:28px;
-      transition:.3s;
-    }
-
-    .focus-box:hover{
-      border-color:#38bdf8;
-      transform:translateY(-6px);
-      background:rgba(56,189,248,.06);
-    }
-
-    .focus-box h4{
-      margin:0 0 10px;
-      color:#38bdf8;
-    }
-
-    .focus-box p{
-      color:#94a3b8;
-      line-height:1.7;
-      margin:0;
-    }
-
-    /* journey timeline */
-    .timeline{
-      margin-top:30px;
-    }
-
-    .timeline-item{
-      display:flex;
-      gap:20px;
-      margin-bottom:30px;
-    }
-
-    .timeline-dot{
-      width:12px;
-      height:12px;
-      background:#38bdf8;
-      border-radius:50%;
-      margin-top:6px;
-      flex-shrink:0;
-    }
-
-    .timeline-content h4{
-      margin:0 0 6px;
-      color:#e2e8f0;
-      font-size:17px;
-    }
-
-    .timeline-content p{
-      margin:0;
-      color:#94a3b8;
-      line-height:1.7;
-    }
-
-    /* actions */
-    .about-actions{
-      margin-top:50px;
-      display:flex;
-      gap:20px;
-      flex-wrap:wrap;
-    }
-
-    .about-actions a{
-      padding:14px 34px;
-      border-radius:12px;
-      font-weight:600;
-      text-decoration:none;
-      transition:.3s;
-      font-size:15px;
-    }
-
-    .btn-primary{
-      background:#38bdf8;
-      color:#020617;
-    }
-
-    .btn-primary:hover{
-      box-shadow:0 0 28px rgba(56,189,248,.55);
-    }
-
-    .btn-outline{
-      border:1px solid #38bdf8;
-      color:#38bdf8;
-    }
-
-    .btn-outline:hover{
-      background:rgba(56,189,248,.12);
-    }
-
-    @media(max-width:768px){
-      .about-card{padding:35px;}
-      .about-title{font-size:32px;}
-    }
+    .about-hero{min-height:100vh;padding:80px 20px;background:radial-gradient(circle at top right,rgba(56,189,248,.18),transparent 55%),radial-gradient(circle at bottom left,rgba(34,197,94,.12),transparent 55%)}
+    .about-wrapper{max-width:1050px;margin:auto}
+    .about-card{background:rgba(2,6,23,.92);border:1px solid #1e293b;border-radius:24px;padding:50px}
+    .about-head{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+    .about-title{font-size:44px;margin:0}
+    .about-subtitle{color:#38bdf8;font-size:20px;margin:10px 0 22px}
+    .about-text{color:#cbd5f5;line-height:1.9;margin-bottom:18px;font-size:16px}
+    .highlight{color:#38bdf8;font-weight:700}
+    .profile-small{width:150px;height:150px;border-radius:24px;object-fit:cover;object-position:center 18%;border:3px solid #38bdf8;box-shadow:0 0 35px rgba(56,189,248,.25)}
+    .divider{margin:42px 0;border:0;border-top:1px solid #1e293b}
+    .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:24px}
+    .info-box{background:rgba(255,255,255,.035);border:1px solid #1e293b;border-radius:18px;padding:24px;transition:.3s}
+    .info-box:hover{transform:translateY(-6px);border-color:#38bdf8;background:rgba(56,189,248,.06)}
+    .info-box h4{margin:0 0 10px;color:#38bdf8}
+    .info-box p{margin:0;color:#94a3b8;line-height:1.7}
+    .about-actions{margin-top:42px;display:flex;gap:18px;flex-wrap:wrap}
+    .about-actions a{padding:14px 28px;border-radius:12px;font-weight:700;text-decoration:none;transition:.3s}
+    .btn-primary{background:#38bdf8;color:#020617}
+    .btn-outline{border:1px solid #38bdf8;color:#38bdf8}
+    .btn-primary:hover{box-shadow:0 0 28px rgba(56,189,248,.5)}
+    .btn-outline:hover{background:rgba(56,189,248,.12)}
+    @media(max-width:768px){.about-card{padding:32px}.about-head{grid-template-columns:1fr}.about-title{font-size:34px}.profile-small{width:130px;height:130px}}
   </style>
 </head>
-
 <body>
 
-<!-- NAVBAR -->
 <header class="navbar">
   <div class="container nav-container">
     <div class="logo">Golu Sharma</div>
@@ -183,127 +43,87 @@
         <li><a href="../index.html">Home</a></li>
         <li><a href="about.html" class="active">About</a></li>
         <li><a href="projects.html">Projects</a></li>
-        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="resources.html">Resources</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<!-- ABOUT -->
 <section class="about-hero">
   <div class="about-wrapper">
     <div class="about-card">
 
-      <h1 class="about-title">Golu Sharma</h1>
-      <div class="about-subtitle">
-        Java Backend Developer • IT Engineering Student
+      <div class="about-head">
+        <div>
+          <h1 class="about-title">Golu Sharma</h1>
+          <div class="about-subtitle">Java Backend Developer | IT Engineering Student</div>
+          <p class="about-text">
+            I am a motivated Information Technology Engineering student from
+            <span class="highlight">ITM College, Gwalior</span>, affiliated with
+            <span class="highlight">RGPV</span>. My focus is backend engineering,
+            software development, problem-solving and building real-world projects.
+          </p>
+        </div>
+        <img src="../assets/images/golu-profile.jpeg" alt="Golu Sharma profile photo" class="profile-small">
       </div>
 
       <p class="about-text">
-        I am a third-year <span class="highlight">Information Technology engineering student</span>
-        at <span class="highlight">ITM University, Gwalior</span>, with a strong interest in
-        backend development and system-level problem solving.
-      </p>
-
-      <p class="about-text">
-        I am deeply curious about how applications work behind the scenes —
-        how requests travel through servers, how databases handle data,
-        and how backend logic turns requirements into reliable systems.
-      </p>
-
-      <p class="about-text">
-        Instead of focusing on surface-level UI, I prefer working on
-        <span class="highlight">logic, data flow, APIs, and backend architecture</span>,
-        where performance and correctness truly matter.
+        I have hands-on learning experience in <span class="highlight">Java, Spring Boot,
+        JDBC, MySQL, REST API fundamentals</span> and backend development concepts.
+        I enjoy understanding how applications work behind the scenes, how data flows,
+        and how backend logic makes systems reliable.
       </p>
 
       <hr class="divider">
 
-      <h2 class="highlight">What I Focus On</h2>
-      <div class="focus-grid">
-        <div class="focus-box">
+      <h2 class="highlight">Education</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <h4>Bachelor's Degree in Information Technology</h4>
+          <p>ITM College, Gwalior<br>2023 - 2027</p>
+        </div>
+        <div class="info-box">
+          <h4>Class 12th - M.P. Board</h4>
+          <p>M.P. Board</p>
+        </div>
+        <div class="info-box">
+          <h4>Class 10th - M.P. Board</h4>
+          <p>M.P. Board</p>
+        </div>
+      </div>
+
+      <hr class="divider">
+
+      <h2 class="highlight">Technical Focus</h2>
+      <div class="info-grid">
+        <div class="info-box">
           <h4>Backend Development</h4>
-          <p>
-            Building backend systems using Java with clean structure,
-            proper layering, and maintainable logic.
-          </p>
+          <p>Java, Spring Boot, Servlets, JDBC and REST API fundamentals.</p>
         </div>
-
-        <div class="focus-box">
-          <h4>REST APIs</h4>
-          <p>
-            Designing APIs that connect frontend, mobile applications,
-            and databases in a reliable and scalable way.
-          </p>
+        <div class="info-box">
+          <h4>Database</h4>
+          <p>MySQL, MySQL Workbench, SQL queries and database connectivity.</p>
         </div>
-
-        <div class="focus-box">
-          <h4>Databases</h4>
-          <p>
-            Understanding data storage, SQL queries, schema design,
-            and backend performance considerations.
-          </p>
+        <div class="info-box">
+          <h4>Core Concepts</h4>
+          <p>OOPs, Exception Handling, Collections, Multithreading and DSA using Java.</p>
         </div>
       </div>
 
       <hr class="divider">
 
-      <h2 class="highlight">My Learning Journey</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <h4>Core Java Foundations</h4>
-            <p>
-              Learned object-oriented programming, logic building,
-              and how Java is used in backend systems.
-            </p>
-          </div>
+      <h2 class="highlight">Experience & Research</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <h4>GDSC - Google Developer Student Clubs</h4>
+          <p>Participated in software development activities, technical discussions and collaborative learning sessions.</p>
         </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <h4>Databases & JDBC</h4>
-            <p>
-              Worked with SQL databases and Java connectivity,
-              understanding how data flows between applications and storage.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <h4>Spring Boot & APIs</h4>
-            <p>
-              Built structured backend projects using controllers,
-              services, repositories, and REST-based communication.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <h4>Current Phase</h4>
-            <p>
-              Strengthening backend fundamentals, building real-world projects,
-              and preparing for backend developer roles.
-            </p>
-          </div>
+        <div class="info-box">
+          <h4>Research Paper - Deepfake Prevention</h4>
+          <p>Presented research on hardware-level cryptographic authentication for digital images and videos at PIPST 2026.</p>
         </div>
       </div>
-
-      <hr class="divider">
-
-      <h2 class="highlight">Career Direction</h2>
-      <p class="about-text">
-        I am preparing for <span class="highlight">backend developer internships and roles</span>
-        where I can apply my skills, learn from real engineering environments,
-        and grow as a professional backend developer.
-      </p>
 
       <div class="about-actions">
         <a href="projects.html" class="btn-primary">View Projects</a>
@@ -316,13 +136,14 @@
 
 <footer class="footer">
   <div class="container footer-content">
-    <p>© 2026 Golu Sharma. All rights reserved.</p>
+    <p>� 2026 Golu Sharma. All rights reserved.</p>
     <div class="footer-links">
-      <a href="https://www.linkedin.com/in/mr-golu-sharma-43a545343" target="_blank">LinkedIn</a>
-      <a href="https://github.com/golusharma23" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/mr-golu-sharma-43a545343" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/golusharma23" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </div>
 </footer>
 
 </body>
 </html>
+

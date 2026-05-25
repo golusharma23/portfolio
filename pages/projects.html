@@ -1,189 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Projects | Golu Sharma</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Projects | Golu Sharma - Java Backend Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Golu Sharma including ATM Management System, Registration Form System, Camera Based Attendance System and Employee Payroll Management System.">
+  <link rel="stylesheet" href="../assets/css/style.css">
 
-    <link rel="stylesheet" href="../assets/css/style.css">
-
-    <style>
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
-            margin-top: 40px;
-        }
-
-        .project-card {
-            background: rgba(2,6,23,0.85);
-            border: 1px solid #1e293b;
-            border-radius: 16px;
-            padding: 28px;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .project-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
-        }
-
-        .project-title {
-            font-size: 24px;
-            color: #38bdf8;
-            margin-bottom: 10px;
-        }
-
-        .project-role {
-            font-weight: 600;
-            margin-bottom: 14px;
-            color: #e2e8f0;
-        }
-
-        .project-desc {
-            color: #94a3b8;
-            margin-bottom: 12px;
-            line-height: 1.6;
-        }
-
-        .tech-stack {
-            font-size: 14px;
-            color: #cbd5f5;
-            margin: 16px 0;
-        }
-
-        .project-btn {
-            margin-top: 18px;
-            display: inline-block;
-        }
-    </style>
+  <style>
+    .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px;margin-top:40px}
+    .project-card{background:rgba(2,6,23,.9);border:1px solid #1e293b;border-radius:20px;padding:28px;transition:.3s}
+    .project-card:hover{transform:translateY(-8px);border-color:#38bdf8;box-shadow:0 20px 45px rgba(0,0,0,.45)}
+    .project-title{font-size:23px;color:#38bdf8;margin-bottom:10px}
+    .project-role{font-weight:700;color:#e2e8f0;margin-bottom:14px}
+    .project-desc{color:#94a3b8;line-height:1.7}
+    .tech-stack{color:#cbd5f5;margin:16px 0}
+    .tag{display:inline-block;margin:6px 6px 0 0;padding:6px 10px;border-radius:999px;background:rgba(56,189,248,.1);color:#38bdf8;font-size:13px;font-weight:700}
+    .project-btn{margin-top:18px;display:inline-block}
+  </style>
 </head>
 <body>
 
-<!-- ================= NAVBAR ================= -->
 <header class="navbar">
-    <div class="container nav-container">
-        <div class="logo">Golu Sharma</div>
-
-        <nav>
-            <ul class="nav-links">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="projects.html" class="active">Projects</a></li>
-                <li><a href="certificates.html">Certificates</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </div>
+  <div class="container nav-container">
+    <div class="logo">Golu Sharma</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
 
-<!-- ================= PROJECTS ================= -->
 <section class="hero">
-    <div class="container hero-content">
-        <h1>Projects</h1>
-        <p class="intro">
-            A selection of backend-focused projects demonstrating
-            real-world problem solving and clean application logic.
-        </p>
+  <div class="container hero-content">
+    <h1>Projects</h1>
+    <p class="intro">
+      Backend-focused projects based on Java, MySQL, Spring Boot, REST APIs and real-world software logic.
+    </p>
 
-        <div class="projects-grid">
+    <div class="projects-grid">
 
-            <!-- PROJECT 1 -->
-            <div class="project-card">
-                <h2 class="project-title">Camera Based Attendance System</h2>
-                <p class="project-role">Backend Application</p>
-
-                <p class="project-desc">
-                    Designed and developed a backend system to automate attendance
-                    processing using REST APIs and a layered Spring Boot architecture.
-                </p>
-
-                <p class="project-desc">
-                    The system handles attendance data, applies business logic
-                    in the service layer, and stores records in a database.
-                </p>
-
-                <p class="tech-stack">
-                    <strong>Tech Stack:</strong>
-                    Java · Spring Boot · Spring Data JPA · Hibernate · H2 Database
-                </p>
-
-                <a href="https://github.com/golusharma23/camera-attendance-system"
-                   target="_blank"
-                   class="btn primary project-btn">
-                   View on GitHub
-                </a>
-            </div>
-
-            <!-- PROJECT 2 -->
-            <div class="project-card">
-                <h2 class="project-title">Employee Payroll Management System</h2>
-                <p class="project-role">Core Java Application</p>
-
-                <p class="project-desc">
-                    Developed a Java-based payroll system to manage employee records
-                    and salary calculations.
-                </p>
-
-                <p class="project-desc">
-                    This project demonstrates strong understanding of
-                    object-oriented programming and backend logic.
-                </p>
-
-                <p class="tech-stack">
-                    <strong>Tech Stack:</strong>
-                    Core Java · OOP · Collections
-                </p>
-
-                <a href="https://github.com/golusharma23/EmployeePayrollManagementSystem"
-                   target="_blank"
-                   class="btn secondary project-btn">
-                   View on GitHub
-                </a>
-            </div>
-
-            <!-- PROJECT 3 -->
-            <div class="project-card">
-                <h2 class="project-title">ATM Management System</h2>
-                <p class="project-role">Backend Logic Simulation</p>
-
-                <p class="project-desc">
-                    Built a backend-driven ATM simulation system handling
-                    balance inquiry, withdrawal, deposit, and transaction flow.
-                </p>
-
-                <p class="project-desc">
-                    The project focuses on secure transaction logic,
-                    conditional workflows, and modular backend design.
-                </p>
-
-                <p class="tech-stack">
-                    <strong>Tech Stack:</strong>
-                    Java · OOP · Exception Handling · Console Application
-                </p>
-
-                <a href="https://github.com/golusharma23/atm-management-system"
-                   target="_blank"
-                   class="btn secondary project-btn">
-                   View on GitHub
-                </a>
-            </div>
-
+      <div class="project-card">
+        <h2 class="project-title">ATM Management System</h2>
+        <p class="project-role">Java + MySQL Backend Project</p>
+        <p class="project-desc">Developed a secure ATM management system with user authentication, balance enquiry and transaction flow.</p>
+        <p class="project-desc">Integrated Java backend logic with MySQL database for secure data handling.</p>
+        <div>
+          <span class="tag">Java</span><span class="tag">STS</span><span class="tag">MySQL</span>
         </div>
+        <a href="https://github.com/golusharma23/atm-management-system" target="_blank" rel="noopener noreferrer" class="btn primary project-btn">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h2 class="project-title">Registration Form System</h2>
+        <p class="project-role">Java + HTML + MySQL Project</p>
+        <p class="project-desc">Created a registration form system with database connectivity and input validation.</p>
+        <p class="project-desc">Connected frontend form with backend logic and MySQL database.</p>
+        <div>
+          <span class="tag">Java</span><span class="tag">HTML</span><span class="tag">MySQL</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h2 class="project-title">Camera Based Attendance System</h2>
+        <p class="project-role">Backend Attendance Project</p>
+        <p class="project-desc">Built an attendance management project focused on attendance tracking, backend workflow and database handling.</p>
+        <p class="project-desc">Useful for understanding real-world attendance automation and backend data flow.</p>
+        <div>
+          <span class="tag">Java</span><span class="tag">Backend</span><span class="tag">Database</span>
+        </div>
+        <a href="https://github.com/golusharma23/camera-attendance-system" target="_blank" rel="noopener noreferrer" class="btn secondary project-btn">View on GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h2 class="project-title">Employee Payroll Management System</h2>
+        <p class="project-role">Core Java Application</p>
+        <p class="project-desc">Developed a Java-based payroll system to manage employee records and salary calculations.</p>
+        <p class="project-desc">This project demonstrates OOP concepts, collections and structured backend logic.</p>
+        <div>
+          <span class="tag">Core Java</span><span class="tag">OOP</span><span class="tag">Collections</span>
+        </div>
+        <a href="https://github.com/golusharma23/EmployeePayrollManagementSystem" target="_blank" rel="noopener noreferrer" class="btn secondary project-btn">View on GitHub</a>
+      </div>
+
     </div>
+  </div>
 </section>
 
-<!-- ================= FOOTER ================= -->
 <footer class="footer">
-    <div class="container footer-content">
-        <p>© 2026 Golu Sharma. All rights reserved.</p>
-
-        <div class="footer-links">
-            <a href="https://www.linkedin.com/in/mr-golu-sharma-43a545343" target="_blank">LinkedIn</a>
-            <a href="https://github.com/golusharma23" target="_blank">GitHub</a>
-        </div>
+  <div class="container footer-content">
+    <p>� 2026 Golu Sharma. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/mr-golu-sharma-43a545343" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/golusharma23" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
+  </div>
 </footer>
 
 </body>
 </html>
+

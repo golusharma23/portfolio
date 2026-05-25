@@ -1,142 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Backend Resources & Roadmap | Golu Sharma</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- SEO -->
-    <meta name="description"
-          content="Complete backend development roadmap and resources by Golu Sharma. Learn Java, JDBC, SQL, REST APIs, Spring Boot with a structured backend learning path.">
-    <meta name="keywords"
-          content="Backend roadmap, Java backend learning, JDBC tutorial, REST API roadmap, Spring Boot resources">
-
-    <link rel="stylesheet" href="../assets/css/style.css">
+<meta charset="UTF-8">
+<title>Backend Roadmap | Golu Sharma</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Backend development roadmap by Golu Sharma covering Core Java, JDBC, SQL, REST APIs, Spring Boot and backend projects.">
+<meta name="keywords" content="Backend Roadmap, Java Backend Roadmap, Golu Sharma, JDBC, SQL, REST API, Spring Boot">
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+.roadmap{max-width:1000px;margin:auto}
+.step{background:rgba(2,6,23,.9);border:1px solid #1e293b;border-radius:20px;padding:28px;margin:24px 0}
+.step h2{color:#38bdf8}
+.step p,.step li{color:#cbd5e1;line-height:1.8}
+.step:hover{border-color:#38bdf8}
+</style>
 </head>
 <body>
 
-<!-- NAVBAR -->
 <header class="navbar">
-    <div class="container nav-container">
-        <div class="logo">Golu Sharma</div>
-        <nav>
-            <ul class="nav-links">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="resources.html" class="active">Resources</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </div>
+<div class="container nav-container">
+<div class="logo">Golu Sharma</div>
+<nav>
+<ul class="nav-links">
+<li><a href="../index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="resources.html" class="active">Resources</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</div>
 </header>
 
-<!-- HERO -->
 <section class="hero">
-<div class="container hero-content" style="max-width:1000px;">
-
+<div class="container roadmap">
 <h1>Backend Development Roadmap</h1>
-
 <p class="intro">
-This page represents a <strong>step-by-step backend learning roadmap</strong>
-based on my own journey as a Java backend developer.
-If you are a beginner or intermediate student, follow this order — no confusion.
+A simple roadmap for learning backend development with Java, databases, APIs and Spring Boot.
 </p>
 
-<hr style="margin:40px 0; border-color:#1e293b;">
-
-<!-- ROADMAP STEP 1 -->
-<h2>Step 1: Core Java Fundamentals</h2>
-<p class="intro">
-Backend development starts with strong Java fundamentals.
-Without Core Java, frameworks will always feel confusing.
-</p>
-<ul class="intro">
-    <li>OOP (Encapsulation, Inheritance, Polymorphism)</li>
-    <li>Collections Framework (List, Map, Set)</li>
-    <li>Exception Handling</li>
-    <li>Basic Multithreading understanding</li>
+<div class="step">
+<h2>Step 1: Core Java</h2>
+<ul>
+<li>OOPs concepts</li>
+<li>Exception handling</li>
+<li>Collections framework</li>
+<li>Basic multithreading</li>
 </ul>
 <a href="tech/java.html" class="btn primary">Read Core Java</a>
+</div>
 
-<hr style="margin:50px 0; border-color:#1e293b;">
-
-<!-- ROADMAP STEP 2 -->
-<h2>Step 2: JDBC & Database Connectivity</h2>
-<p class="intro">
-JDBC teaches how Java talks directly to databases.
-This step builds database confidence before Spring Boot.
-</p>
-<ul class="intro">
-    <li>Database connections using JDBC</li>
-    <li>PreparedStatement & ResultSet</li>
-    <li>Basic transaction flow</li>
+<div class="step">
+<h2>Step 2: JDBC</h2>
+<ul>
+<li>Database connection</li>
+<li>PreparedStatement</li>
+<li>ResultSet</li>
+<li>Transaction basics</li>
 </ul>
 <a href="tech/jdbc.html" class="btn primary">Read JDBC</a>
+</div>
 
-<hr style="margin:50px 0; border-color:#1e293b;">
-
-<!-- ROADMAP STEP 3 -->
-<h2>Step 3: SQL & Database Design</h2>
-<p class="intro">
-Every backend system depends on database design and query efficiency.
-</p>
-<ul class="intro">
-    <li>SQL queries (SELECT, INSERT, UPDATE, DELETE)</li>
-    <li>Primary & Foreign Keys</li>
-    <li>Normalization basics</li>
+<div class="step">
+<h2>Step 3: SQL & MySQL</h2>
+<ul>
+<li>CRUD queries</li>
+<li>Primary key and foreign key</li>
+<li>Joins and relationships</li>
+<li>Database design basics</li>
 </ul>
 <a href="tech/sql.html" class="btn primary">Read SQL</a>
+</div>
 
-<hr style="margin:50px 0; border-color:#1e293b;">
-
-<!-- ROADMAP STEP 4 -->
-<h2>Step 4: REST APIs & Backend Communication</h2>
-<p class="intro">
-REST APIs define how frontend and backend communicate.
-This is the heart of backend development.
-</p>
-<ul class="intro">
-    <li>HTTP methods (GET, POST, PUT, DELETE)</li>
-    <li>Request–Response lifecycle</li>
-    <li>Status codes & validation</li>
+<div class="step">
+<h2>Step 4: REST APIs</h2>
+<ul>
+<li>GET, POST, PUT, DELETE</li>
+<li>Request and response flow</li>
+<li>Status codes</li>
+<li>Validation basics</li>
 </ul>
-<a href="tech/rest-api.html" class="btn primary">Read REST APIs</a>
+<a href="tech/rest-api.html" class="btn primary">Read REST API</a>
+</div>
 
-<hr style="margin:50px 0; border-color:#1e293b;">
-
-<!-- ROADMAP STEP 5 -->
-<h2>Step 5: Spring Boot Framework</h2>
-<p class="intro">
-Spring Boot helps build real-world backend systems faster
-using layered architecture.
-</p>
-<ul class="intro">
-    <li>Controller → Service → Repository flow</li>
-    <li>Spring Data JPA</li>
-    <li>Clean backend architecture</li>
+<div class="step">
+<h2>Step 5: Spring Boot</h2>
+<ul>
+<li>Controller, Service, Repository</li>
+<li>Spring Data JPA</li>
+<li>Layered architecture</li>
+<li>Backend project structure</li>
 </ul>
 <a href="tech/spring-boot.html" class="btn primary">Read Spring Boot</a>
+</div>
 
-<hr style="margin:50px 0; border-color:#1e293b;">
-
-<!-- THINKING -->
-<h2>Backend Developer Thinking</h2>
-<ul class="intro">
-    <li>Understanding how requests flow inside the server</li>
-    <li>Writing maintainable and readable code</li>
-    <li>Solving problems logically instead of memorizing</li>
-</ul>
-
-<h2>Next Step</h2>
-<p class="intro">
-After completing this roadmap, focus on building backend projects.
-Real learning happens when things break and you fix them.
+<div class="step">
+<h2>Next Step: Build Projects</h2>
+<p>
+After learning these topics, build real projects like ATM Management System,
+Registration Form System and Attendance Management System.
 </p>
-
-<div class="hero-buttons" style="margin-top:30px;">
-    <a href="projects.html" class="btn primary">View Backend Projects</a>
-    <a href="contact.html" class="btn secondary">Contact Me</a>
+<a href="projects.html" class="btn primary">View Projects</a>
 </div>
 
 </div>
@@ -144,10 +108,10 @@ Real learning happens when things break and you fix them.
 
 <footer class="footer">
 <div class="container footer-content">
-<p>© 2026 Golu Sharma. All rights reserved.</p>
+<p>� 2026 Golu Sharma. All rights reserved.</p>
 <div class="footer-links">
-<a href="https://www.linkedin.com/in/mr-golu-sharma-43a545343" target="_blank">LinkedIn</a>
-<a href="https://github.com/golusharma23" target="_blank">GitHub</a>
+<a href="https://www.linkedin.com/in/mr-golu-sharma-43a545343" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://github.com/golusharma23" target="_blank" rel="noopener noreferrer">GitHub</a>
 </div>
 </div>
 </footer>
