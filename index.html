@@ -51,7 +51,7 @@
       padding: 60px 20px;
     }
 
-    /* ---------------- HERO ---------------- */
+    /* ---------------- HERO ---------------- */    .hero-grid { display:block; max-width:760px; } .hero-text { max-width:760px; }   
     .hero {
       min-height: 100vh;
       display: flex;
@@ -206,7 +206,7 @@
     }
 
     /* ---------------- RESPONSIVE ---------------- */
-    @media (max-width: 768px) {
+    @media (max-width: 768px) { .hero-grid { text-align:left; }  .stats { justify-content:flex-start; }
       .hero h1 { font-size: 42px; }
       .floating-clock {
         width: 90px;
@@ -236,7 +236,7 @@
   ======================================================= -->
   <section class="hero">
     <div class="container">
-      <p class="tagline">WELCOME TO MY PORTFOLIO</p>
+      <div class="hero-grid"><div class="hero-text"><p class="tagline">WELCOME TO MY PORTFOLIO</p>
       <h1>Golu Sharma</h1>
       <div class="role">Java Backend Developer</div>
 
@@ -255,10 +255,7 @@
       </ul>
 
       <div class="stats">
-        <div class="stat">
-          <h2>5+</h2>
-          <p>Certifications</p>
-        </div>
+        <div class="stat"><h2>Backend</h2><p>Focus</p></div>
         <div class="stat">
           <h2>3+</h2>
           <p>Projects</p>
@@ -267,9 +264,7 @@
           <h2>IT</h2>
           <p>Engineering</p>
         </div>
-      </div>
-    </div>
-  </section>
+      </div></div></div></div></section>
 
   <!-- ======================================================
        BACKEND FOCUS
@@ -436,3 +431,8 @@
 
 </body>
 </html>
+
+
+
+
+
